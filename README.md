@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Abdurazak Mohamad
+# 👋 Hi, I'm Aman
 
-### 🎓 Informatica student in Italy — learning programming step by step, building small projects every week
+### 🎓 Informatica student — learning programming step by step, building small projects every week
 
 ![C++](https://img.shields.io/badge/C%2B%2B-Learning-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -12,7 +12,7 @@
 
 ## 🚀 About me
 
-- 🎓 Studying **Informatica** in Italy
+- 🎓 Studying **Informatica**
 - 💻 Learning **C++** from the very beginning: variables, conditions, loops, functions
 - 🌐 Learning **web development**: HTML, CSS and JavaScript
 - 🛠️ I learn by building: small, finished projects instead of only theory
