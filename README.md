@@ -2,6 +2,17 @@
 
 ### 🎓 Informatica student — learning programming step by step, building small projects along the way.
 
+Ciao! Sono Aman Brown e sto imparando programmazione e sviluppo web.
+Ecco due miei piccoli progetti:
+
+🧮 Calcolatrice web
+https://github.com/abdurazakmohamed96-star/calculator-web
+
+🎮 Progetti di apprendimento in C++
+https://github.com/abdurazakmohamed96-star/cpp-learning-projects
+
+Sto costruendo le mie competenze un progetto alla volta.
+
 ---
 
 ## 💻 What I'm learning
